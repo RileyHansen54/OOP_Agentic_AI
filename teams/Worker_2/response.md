@@ -1,0 +1,1 @@
+Hi — I’m an AI assistant (not a human), so I don’t have feelings, but I’m here and ready to help. How can I assist you today?
